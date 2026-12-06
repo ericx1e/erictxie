@@ -5,6 +5,14 @@
  */
 const PROJECTS = [
   {
+    name: 'Buffet Battle',
+    img: 'images/buffetbattle.png',
+    emoji: '🍗',
+    desc: 'An async autobattler where everyday foods fight on a dinner plate. Draft dishes from the buffet, merge copies to cook them into something stronger, and send your plate against other players’.',
+    live: 'https://buffetbattle.com',
+    featured: true,
+  },
+  {
     name: 'Word Bord',
     img: 'images/wordbord.png',
     emoji: '🅱️',

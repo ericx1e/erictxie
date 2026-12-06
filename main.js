@@ -438,7 +438,7 @@
   }
 
   function spawnToys() {
-    var count = Math.max(9, Math.min(15, Math.round(vw() / 110)));
+    var count = Math.max(9, Math.min(24, Math.round(vw() / 100)));
     looseTotal += count;
 
     for (var i = 0; i < count; i++) {
@@ -1043,5 +1043,10 @@
   requestAnimationFrame(render);
 
   // console handle for poking at the world
-  window.__toybox = { engine: engine, entities: entities, cards: cards, toys: toys, letters: letters, walls: walls };
+  window.__toybox = {
+    engine: engine, entities: entities, cards: cards, toys: toys, letters: letters, walls: walls,
+    // used by holiday.js to hang its sign and build the snowman
+    entById: entById, mouseConstraint: mouseConstraint, makeRope: makeRope,
+    addStringLines: addStringLines, LETTER_FILTER: LETTER_FILTER
+  };
 })();
